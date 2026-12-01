@@ -1,0 +1,1 @@
+# vitest-browser-path-repro
